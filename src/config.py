@@ -1,3 +1,5 @@
+from dataclasses import dataclass
+
 PITCH_LENGTH = 105.0
 PITCH_WIDTH = 68.0
 
